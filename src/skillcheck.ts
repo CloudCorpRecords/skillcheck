@@ -41,7 +41,7 @@
  */
 import type { SkillIssue, ValidateSkillResult } from "./types.js";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 const NAME_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const LINK_PATTERN = /\[([^\]]*)\]\(([^)]+)\)/g;
